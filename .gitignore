@@ -1,0 +1,13 @@
+# Maven target and build artifacts
+/target/
+*.war
+
+# IDE files
+.vscode/
+
+# SQLite DB and secrets
+todo.db
+token.txt
+
+# Other generated files
+**/classes/
